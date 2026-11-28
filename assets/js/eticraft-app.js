@@ -3,7 +3,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/fireba
 import { getAuth, signInWithPopup, GoogleAuthProvider, signOut } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDe36CpQIndbGJ7Wq9ViBQJZXRYJY4LD9U",
+  apiKey: "AIzaSyDe36CpQIndbGJ7Wq9ViBQJZXRYJY4lD9U",
   authDomain: "eighty-knee.firebaseapp.com",
   projectId: "eighty-knee",
   storageBucket: "eighty-knee.firebasestorage.app",
