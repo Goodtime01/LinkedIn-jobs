@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.goodtime_jobs.twa",
+      "sha256_cert_fingerprints": [
+        "68:35:95:BD:30:6F:C7:C8:B2:93:15:DA:CC:19:16:41:4C:FE:10:2B:11:2B:7A:57:54:22:7D:85:DD:CD:61:33"
+      ]
+    }
+  }
+]
